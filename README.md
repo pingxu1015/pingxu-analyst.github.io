@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Wenxu
+# 👋 Hi, I’m Ping XU
 
 📍 Based in Munich, Germany  
 📊 Marketing & Data Analytics  
