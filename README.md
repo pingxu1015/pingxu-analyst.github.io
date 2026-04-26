@@ -43,5 +43,5 @@ Analyze campaign performance, conversion funnel, and customer segmentation.
 ---
 
 ## 📬 Contact
-- LinkedIn: (https://www.linkedin.com/in/ping-xu/?locale=en)
+- LinkedIn: (https://www.linkedin.com/in/ping-xu)
 - Email: (pingxu1015@gmail.com)
